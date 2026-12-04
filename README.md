@@ -1,125 +1,107 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-dark.svg" width="100%" alt="Moksha Jain — building useful software, exploring intelligent systems.">
+  <img src="./assets/hero-dark.svg" width="100%" alt="Moksha Jain — mdevworks. Building thoughtful software. Exploring intelligent systems.">
 </picture>
 
-<h3 align="center">Computer Engineering Student · Full-Stack Developer · AI/ML Enthusiast</h3>
+**Computer Engineering Student · Full-Stack Developer · AI/ML Enthusiast**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/moksha-j/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:mkj@somaiya.edu">Email</a> &nbsp; / &nbsp;
-  <a href="https://github.com/mdevworks?tab=repositories">Repositories</a>
-</p>
+I'm Moksha, a fourth-year Computer Engineering student at **K.J. Somaiya College of Engineering, Mumbai**. I enjoy turning practical problems into useful applications—from the interface people use to the data and workflows behind it.
 
----
+Three internships have given me hands-on experience with **HRMS development, Java web applications, and AI-assisted business automation**. My interests connect full-stack engineering with NLP, explainable AI, and intelligent software.
 
-### `~ $ whoami`
+[LinkedIn](https://www.linkedin.com/in/moksha-j/) &nbsp; · &nbsp; [Email](mailto:mkj@somaiya.edu) &nbsp; · &nbsp; [Explore my code](https://github.com/mdevworks?tab=repositories)
 
-I'm **Moksha**, a fourth-year Computer Engineering student at **K.J. Somaiya College of Engineering, Mumbai**. I build full-stack applications and explore how AI can make everyday software more useful.
+### Where my interests meet
 
-My experience spans **HRMS workflows, database-backed applications, and AI-assisted business automation** through internships at Aimtech Business Solutions, DEVLOOOPERS, and Squad Infotech. I'm interested in the whole journey: understanding a problem, designing the data, building the interface, and making the pieces work together.
+**Build** — Full-stack applications, responsive interfaces, and database-driven workflows.<br>
+**Explore** — Machine learning, NLP, and explainable intelligent systems.<br>
+**Connect** — AI workflow automation and practical business needs.
 
-```text
-interests.log
-├── Practical full-stack software
-├── NLP and explainable AI
-└── Business workflow automation
-```
+<img src="./assets/divider.svg" width="100%" height="32" alt="">
 
-## Selected projects
+## Selected work
 
-*These projects are listed in my resume. Public source repositories and live demos are not linked here; a public code sample follows separately.*
+These four projects are listed in my resume. Their source repositories and live demos are not publicly linked here.
 
-### ◈ GUSTOSO
-**Full-stack restaurant management platform**
+<table>
+<tr><td>
+<h3>Explainable Hybrid Quantum–Classical Oral Cancer Detection</h3>
+<p><strong>Intelligent systems / model interpretability</strong></p>
+<p>A hybrid deep learning framework combining convolutional and quantum neural networks to analyse histopathological images for oral cancer detection, with an emphasis on prediction accuracy and interpretability.</p>
+<p><code>CNNs</code> <code>Quantum Neural Networks</code> <code>Explainable AI</code> <code>Deep Learning</code></p>
+</td></tr>
+</table>
 
-A restaurant platform connecting customer-facing features with administrative workflows. Includes dynamic menus, a cart, authentication, real-time reservations, and MongoDB schemas for users, orders, and reservations.
+<table>
+<tr><td>
+<h3>GUSTOSO</h3>
+<p><strong>Full-stack restaurant management</strong></p>
+<p>A restaurant platform with dynamic menus, a cart, authentication, real-time reservations, and administrative workflows. MongoDB schemas connect users, orders, and reservations.</p>
+<p><code>MongoDB</code> <code>Express.js</code> <code>React.js</code> <code>Node.js</code></p>
+</td></tr>
+</table>
 
-`MongoDB` · `Express.js` · `React.js` · `Node.js`
+<table>
+<tr><td>
+<h3>Career Path Recommendation System</h3>
+<p><strong>Data-informed career exploration</strong></p>
+<p>An interactive counselling platform that organises structured career data and user preferences to support personalised career-path exploration through an accessible web interface.</p>
+<p><code>Data Analytics</code> <code>Web Development</code> <code>Structured Data</code></p>
+</td></tr>
+</table>
 
-### ◈ Explainable Hybrid Quantum–Classical Oral Cancer Detection
-**Deep learning with an emphasis on interpretability**
+<table>
+<tr><td>
+<h3>AI Document Summarization System</h3>
+<p><strong>Language processing / information retrieval</strong></p>
+<p>An NLP-based application that extracts important information from lengthy text and generates concise summaries through a simple interface.</p>
+<p><code>Python</code> <code>NLP</code> <code>Text Processing</code></p>
+</td></tr>
+</table>
 
-A hybrid framework combining convolutional and quantum neural networks to analyse histopathological images for oral cancer detection. The project explores prediction accuracy alongside model interpretability.
+### A public code sample
 
-`CNNs` · `Quantum Neural Networks` · `Explainable AI` · `Deep Learning`
+**[PowerShell File Automation](https://github.com/mdevworks/Moksha-DevOps-Lab-CA-2026)** — A lab project that sorts files by extension, creates timestamped backups before moving them, and logs operations and errors. Includes a test script, GitHub Actions workflow, Dockerfile, and execution screenshots.
 
-### ◈ Career Path Recommendation System
-**Structured information for career exploration**
+[Browse the repository](https://github.com/mdevworks/Moksha-DevOps-Lab-CA-2026) · [Read the implementation](https://github.com/mdevworks/Moksha-DevOps-Lab-CA-2026/blob/main/Scripts/FileAutomation.ps1)
 
-An interactive career counselling platform that brings structured career data and user preferences together to support personalised career-path exploration through an accessible web interface.
+<img src="./assets/divider.svg" width="100%" height="32" alt="">
 
-`Data Analytics` · `Web Development` · `Structured Data`
+## Experience in practice
 
-### ◈ AI Document Summarization System
-**Making lengthy documents easier to navigate**
+**AI Business Analyst Intern · Aimtech Business Solutions Pvt. Ltd.**<br>
+Designed AI-powered business workflows; researched Tally and accounting solutions to support website strategy. Developed an accountant-focused website and created AI-assisted marketing content and videos.
 
-An NLP-based application that extracts key information from lengthy text and generates concise summaries through a simple interface for information retrieval.
+**Full Stack Developer Intern · DEVLOOOPERS**<br>
+Developed customised HRMS modules for employee, attendance, leave, and payroll workflows with React.js, Node.js, REST APIs, and databases. Supported responsive feature development, testing, issue resolution, and deployment.
 
-`Python` · `Natural Language Processing` · `Text Processing`
+**Java & Web Development Intern · Squad Infotech Pvt. Ltd.**<br>
+Built a Library Management System with Java, Servlets, JDBC, HTML, CSS, and MySQL. Worked on book cataloguing, user transactions, CRUD operations, debugging, testing, and technical documentation.
 
-## Code to explore
+## Technical toolkit
 
-### [PowerShell File Automation](https://github.com/mdevworks/Moksha-DevOps-Lab-CA-2026)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,py,js,react,nodejs,mysql,mongodb&amp;theme=light">
+  <img src="https://skillicons.dev/icons?i=java,py,js,react,nodejs,mysql,mongodb&amp;theme=dark" height="40" alt="Java, Python, JavaScript, React, Node.js, MySQL, MongoDB">
+</picture>
 
-An automation lab project that sorts incoming files by extension, creates timestamped backup copies before moving files, and logs successful operations and errors. The repository includes the PowerShell implementation, a test script, a GitHub Actions workflow, a Dockerfile, and execution screenshots.
+| Area | Technologies & practices |
+| :--- | :--- |
+| **Languages** | Java, Python, C, C++, JavaScript, SQL |
+| **Frontend** | React.js, HTML, CSS, responsive web design, UI/UX |
+| **Backend** | Node.js, Express.js, REST APIs, Java Servlets, JDBC, API integration |
+| **Data** | MySQL, MongoDB, data modelling, database design, CRUD operations |
+| **AI / ML** | Machine learning, deep learning, NLP, explainable AI, AI workflow automation |
+| **Engineering** | Full-stack development, application testing, debugging, deployment support, business research |
 
-`PowerShell` · `File Operations` · `Logging` · `GitHub Actions`
+## Learning & foundations
 
-[Explore repository](https://github.com/mdevworks/Moksha-DevOps-Lab-CA-2026) &nbsp; / &nbsp; [Read the script](https://github.com/mdevworks/Moksha-DevOps-Lab-CA-2026/blob/main/Scripts/FileAutomation.ps1)
+**B.Tech in Computer Engineering** · 2024–2027<br>
+K.J. Somaiya College of Engineering, Mumbai
 
----
-
-## Experience
-
-### Aimtech Business Solutions Pvt. Ltd.
-**AI Business Analyst Intern** · Mumbai
-
-- Designed AI-powered workflows to automate internal business processes; researched Tally and accounting solutions to support website strategy and a company website revamp.
-- Developed an accountant-focused website and created AI-assisted content and marketing videos for business communication.
-
-### DEVLOOOPERS
-**Full Stack Developer Intern** · Mumbai
-
-- Developed customised HRMS modules for employee, attendance, leave, and payroll workflows using React.js, Node.js, REST APIs, and database operations.
-- Translated client requirements into responsive full-stack features and supported testing, issue resolution, and deployment.
-
-### Squad Infotech Pvt. Ltd.
-**Java & Web Development Intern** · Mumbai
-
-- Built a Library Management System with Java, Servlets, JDBC, HTML, CSS, and MySQL for book cataloguing and user transactions.
-- Worked on CRUD operations, debugging, application testing, and technical documentation.
-
-## Tools & technologies
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,py,c,cpp,js&amp;theme=dark" height="42" alt="Java, Python, C, C++, JavaScript">
-
-Java · Python · C · C++ · JavaScript · SQL
-
-**Web & databases**
-
-<img src="https://skillicons.dev/icons?i=react,html,css,nodejs,express,mysql,mongodb&amp;theme=dark" height="42" alt="React, HTML, CSS, Node.js, Express, MySQL, MongoDB">
-
-React.js · HTML · CSS · Node.js · Express.js · Java Servlets · JDBC · REST APIs · API integration · MySQL · MongoDB
-
-**AI & data**
-
-Machine learning · Deep learning · Natural language processing · Explainable AI · AI workflow automation · Data modelling · Database design
-
-**Engineering practice**
-
-Responsive web design · UI/UX · Full-stack development · CRUD operations · Application testing · Debugging · Deployment support · Business research
-
-## Education
-
-**K.J. Somaiya College of Engineering, Mumbai**<br>
-B.Tech in Computer Engineering · **2024–2027**
-
-**K.J. Somaiya Polytechnic, Mumbai**<br>
-Diploma in Computer Engineering · **2021–2024**
+**Diploma in Computer Engineering** · 2021–2024<br>
+K.J. Somaiya Polytechnic, Mumbai
 
 <details>
 <summary><strong>Certifications</strong></summary>
@@ -130,10 +112,10 @@ Diploma in Computer Engineering · **2021–2024**
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" height="32" alt="">
 
-### Let's build something useful.
+### Thoughtful ideas. Useful software.
 
-Interested in full-stack development, practical AI applications, or business automation? [Connect on LinkedIn](https://www.linkedin.com/in/moksha-j/) or [send me an email](mailto:mkj@somaiya.edu).
+I'm interested in conversations about full-stack development, practical AI, and business automation.
 
-[Browse my repositories](https://github.com/mdevworks?tab=repositories) · [Explore my GitHub activity](https://github.com/mdevworks?tab=overview)
+**[Let's connect](https://www.linkedin.com/in/moksha-j/)** · [mkj@somaiya.edu](mailto:mkj@somaiya.edu) · [GitHub activity](https://github.com/mdevworks?tab=overview)
