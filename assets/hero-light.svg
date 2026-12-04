@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+<title id="title">Moksha Jain</title>
+<desc id="desc">A terminal-inspired banner connecting interfaces, data and intelligent systems.</desc>
+<defs>
+<linearGradient id="surface" x2="1" y2="1"><stop stop-color="#F6F8FA"/><stop offset="1" stop-color="#EAF1F7"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#087E8B"/><stop offset="1" stop-color="#087E8B" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#526579" stroke-opacity=".06"/></pattern>
+<style>.cursor{animation:blink 1s steps(2,end) 3}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+</defs>
+<rect x="1" y="1" width="958" height="258" rx="18" fill="url(#surface)" stroke="#CAD7E3"/>
+<rect x="640" y="1" width="300" height="258" fill="url(#grid)"/>
+<path d="M32 49H928" stroke="#CAD7E3"/>
+<g fill="#526579"><circle cx="34" cy="27" r="4"/><circle cx="50" cy="27" r="4"/><circle cx="66" cy="27" r="4"/></g>
+<text x="91" y="32" fill="#526579" font-family="Consolas,monospace" font-size="14">mdevworks / profile</text>
+<text x="40" y="100" fill="#087E8B" font-family="Consolas,monospace" font-size="21">hello, world.</text>
+<text x="36" y="173" fill="#172337" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Moksha Jain</text>
+<rect class="cursor" x="447" y="125" width="10" height="48" rx="1" fill="#087E8B"/>
+<text x="40" y="215" fill="#526579" font-family="Segoe UI,Arial,sans-serif" font-size="22">Build with purpose. Keep exploring.</text>
+<g fill="none" stroke="#087E8B" stroke-width="1.5">
+<path d="M696 110H738Q752 110 752 124V175Q752 189 767 189H800M752 143H848V101" opacity=".55"/>
+<rect x="626" y="78" width="70" height="62" rx="8" fill="#EAF1F7"/>
+<path d="M626 94H696M643 109l-7 7 7 7m36-14 7 7-7 7m-15-18-7 22"/>
+<rect x="800" y="160" width="70" height="58" rx="8" fill="#EAF1F7"/>
+<ellipse cx="835" cy="177" rx="18" ry="6"/>
+<path d="M817 177v22c0 8 36 8 36 0v-22m-36 11c0 8 36 8 36 0"/>
+<circle cx="848" cy="82" r="27" fill="#EAF1F7"/>
+<path d="m835 74 23 2-12 17-11-19m11 19 15-1m-3-16 3 16"/>
+</g>
+<g fill="#087E8B"><circle cx="835" cy="74" r="3"/><circle cx="858" cy="76" r="3"/><circle cx="846" cy="93" r="3"/><circle cx="861" cy="92" r="3"/><circle cx="752" cy="143" r="4"/></g>
+<path d="M40 244H600" stroke="url(#accent)" stroke-width="2"/>
+</svg>
