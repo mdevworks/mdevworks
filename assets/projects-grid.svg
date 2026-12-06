@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="884" viewBox="0 0 1200 884" role="img" aria-labelledby="title desc">
+  <title id="title">Selected projects by Moksha Jain</title>
+  <desc id="desc">A two-column grid presenting four projects listed on Moksha Jain's resume. No source repository links are claimed.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171225"/><stop offset="1" stop-color="#25183d"/></linearGradient>
+    <linearGradient id="line" x2="1"><stop stop-color="#7952D6"/><stop offset=".52" stop-color="#C06CFA"/><stop offset="1" stop-color="#86D9FF"/></linearGradient>
+  </defs>
+  <rect width="1200" height="884" rx="34" fill="#100d19"/>
+  <text x="48" y="55" fill="#C7B5FF" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">SELECTED WORK  /  RESUME PROJECTS</text>
+  <path d="M48 76H1152" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g transform="translate(32 104)">
+      <rect width="556" height="352" rx="24" fill="url(#bg)" stroke="#5E448C" stroke-width="2"/>
+      <circle cx="493" cy="57" r="29" fill="#30204B"/><path d="M481 56h24m-12-12v24M485 48l16 16m0-16-16 16" stroke="#D8C9FF" stroke-width="3" stroke-linecap="round"/>
+      <text x="30" y="48" fill="#F0A9D9" font-size="14" font-weight="700" letter-spacing="2">AI  /  HEALTHCARE</text>
+      <text x="30" y="99" fill="#F7F4FF" font-size="28" font-weight="700">Explainable oral cancer</text><text x="30" y="133" fill="#F7F4FF" font-size="28" font-weight="700">detection</text>
+      <text x="30" y="185" fill="#D2CBE0" font-size="18">Hybrid CNN and quantum neural networks</text><text x="30" y="214" fill="#D2CBE0" font-size="18">for histopathology analysis, with a focus</text><text x="30" y="243" fill="#D2CBE0" font-size="18">on prediction interpretability.</text>
+      <rect x="30" y="283" width="76" height="34" rx="17" fill="#3B2858"/><text x="49" y="306" fill="#E8DFFF" font-size="14">CNN</text><rect x="116" y="283" width="177" height="34" rx="17" fill="#3B2858"/><text x="131" y="306" fill="#E8DFFF" font-size="14">Quantum neural nets</text><rect x="303" y="283" width="142" height="34" rx="17" fill="#3B2858"/><text x="319" y="306" fill="#E8DFFF" font-size="14">Explainable AI</text>
+    </g>
+    <g transform="translate(612 104)">
+      <rect width="556" height="352" rx="24" fill="url(#bg)" stroke="#5E448C" stroke-width="2"/>
+      <circle cx="493" cy="57" r="29" fill="#30204B"/><path d="M477 46h32v23h-32zM482 41h22v5h-22zm2 13h18m-18 7h12" fill="none" stroke="#FFC2D9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="30" y="48" fill="#F0A9D9" font-size="14" font-weight="700" letter-spacing="2">FULL STACK  /  HOSPITALITY</text>
+      <text x="30" y="99" fill="#F7F4FF" font-size="30" font-weight="700">GUSTOSO</text>
+      <text x="30" y="151" fill="#D2CBE0" font-size="18">Restaurant platform with dynamic menus,</text><text x="30" y="180" fill="#D2CBE0" font-size="18">cart, authentication, live reservations,</text><text x="30" y="209" fill="#D2CBE0" font-size="18">and admin workflows.</text>
+      <text x="30" y="254" fill="#BEB0D8" font-size="16">MongoDB models users, orders &amp; reservations.</text>
+      <rect x="30" y="283" width="101" height="34" rx="17" fill="#3B2858"/><text x="48" y="306" fill="#E8DFFF" font-size="14">MongoDB</text><rect x="141" y="283" width="104" height="34" rx="17" fill="#3B2858"/><text x="159" y="306" fill="#E8DFFF" font-size="14">Express</text><rect x="255" y="283" width="83" height="34" rx="17" fill="#3B2858"/><text x="274" y="306" fill="#E8DFFF" font-size="14">React</text><rect x="348" y="283" width="82" height="34" rx="17" fill="#3B2858"/><text x="366" y="306" fill="#E8DFFF" font-size="14">Node.js</text>
+    </g>
+    <g transform="translate(32 480)">
+      <rect width="556" height="352" rx="24" fill="url(#bg)" stroke="#5E448C" stroke-width="2"/>
+      <circle cx="493" cy="57" r="29" fill="#30204B"/><path d="M493 73V43m0 9-14-9m14 17 15-10m-15 2 13-14" fill="none" stroke="#A6E6FF" stroke-width="3" stroke-linecap="round"/><circle cx="493" cy="42" r="4" fill="#A6E6FF"/><circle cx="478" cy="42" r="4" fill="#A6E6FF"/><circle cx="508" cy="52" r="4" fill="#A6E6FF"/>
+      <text x="30" y="48" fill="#F0A9D9" font-size="14" font-weight="700" letter-spacing="2">WEB  /  CAREER EXPLORATION</text>
+      <text x="30" y="99" fill="#F7F4FF" font-size="29" font-weight="700">Career path recommendation</text>
+      <text x="30" y="151" fill="#D2CBE0" font-size="18">Interactive counselling platform that</text><text x="30" y="180" fill="#D2CBE0" font-size="18">organises career data and user preferences</text><text x="30" y="209" fill="#D2CBE0" font-size="18">to support personalised exploration.</text>
+      <rect x="30" y="283" width="158" height="34" rx="17" fill="#3B2858"/><text x="48" y="306" fill="#E8DFFF" font-size="14">Structured data</text><rect x="198" y="283" width="148" height="34" rx="17" fill="#3B2858"/><text x="216" y="306" fill="#E8DFFF" font-size="14">Web development</text><rect x="356" y="283" width="153" height="34" rx="17" fill="#3B2858"/><text x="375" y="306" fill="#E8DFFF" font-size="14">Recommendations</text>
+    </g>
+    <g transform="translate(612 480)">
+      <rect width="556" height="352" rx="24" fill="url(#bg)" stroke="#5E448C" stroke-width="2"/>
+      <circle cx="493" cy="57" r="29" fill="#30204B"/><path d="M483 42h17l9 9v22h-26zM500 42v10h9m-20 8h15m-15 7h15" fill="none" stroke="#FFD0A8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="30" y="48" fill="#F0A9D9" font-size="14" font-weight="700" letter-spacing="2">PYTHON  /  LANGUAGE TECHNOLOGY</text>
+      <text x="30" y="99" fill="#F7F4FF" font-size="29" font-weight="700">AI document summarization</text>
+      <text x="30" y="151" fill="#D2CBE0" font-size="18">Python and NLP application that extracts</text><text x="30" y="180" fill="#D2CBE0" font-size="18">important information from long text and</text><text x="30" y="209" fill="#D2CBE0" font-size="18">turns it into concise summaries.</text>
+      <rect x="30" y="283" width="91" height="34" rx="17" fill="#3B2858"/><text x="49" y="306" fill="#E8DFFF" font-size="14">Python</text><rect x="131" y="283" width="76" height="34" rx="17" fill="#3B2858"/><text x="149" y="306" fill="#E8DFFF" font-size="14">NLP</text><rect x="217" y="283" width="145" height="34" rx="17" fill="#3B2858"/><text x="236" y="306" fill="#E8DFFF" font-size="14">Text processing</text>
+    </g>
+  </g>
+</svg>

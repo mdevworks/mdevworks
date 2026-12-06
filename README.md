@@ -20,13 +20,9 @@ I’m **Moksha Jain**, studying Computer Engineering at **K.J. Somaiya College o
 
 My internship experience spans full-stack HRMS development, Java web applications, and AI-assisted business workflows. I enjoy working across a product—from its interface to the APIs, data, and processes behind it.
 
-<table>
-  <tr>
-    <td align="center" width="33%"><strong>Build</strong><br>Full-stack applications<br>and database workflows</td>
-    <td align="center" width="33%"><strong>Explore</strong><br>Machine learning, NLP,<br>and explainable AI</td>
-    <td align="center" width="33%"><strong>Connect</strong><br>Useful software for<br>practical needs</td>
-  </tr>
-</table>
+**Build** · Full-stack applications and database-backed workflows<br>
+**Explore** · Machine learning, NLP, and explainable AI<br>
+**Connect** · Useful software for practical needs
 
 ---
 
@@ -35,33 +31,26 @@ My internship experience spans full-stack HRMS development, Java web application
 
   <p>These four projects are listed on my resume. Their source repositories and live demos are not publicly linked here.</p>
 
-  <table>
-    <tr>
-      <td width="36%" valign="middle"><img src="./assets/quantum.svg" width="100%" alt="Purple network illustration for the hybrid quantum–classical oral cancer detection project"></td>
-      <td valign="top"><h3>Explainable oral cancer detection</h3><p>A hybrid deep learning approach combining convolutional and quantum neural networks to analyse histopathological images, with a focus on prediction and interpretability.</p><sub>CNN · Quantum neural networks · Explainable AI</sub></td>
-    </tr>
-  </table>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/projects-list.svg">
+    <img src="./assets/projects-grid.svg" width="100%" alt="Four resume-listed projects in a purple portfolio: oral cancer detection, GUSTOSO restaurant platform, career path recommendation, and AI document summarization. Project source repositories and demos are not public.">
+  </picture>
 
-  <table>
-    <tr>
-      <td width="36%" valign="middle"><img src="./assets/gustoso.svg" width="100%" alt="Purple restaurant interface illustration for GUSTOSO"></td>
-      <td valign="top"><h3>GUSTOSO</h3><p>A restaurant platform with dynamic menus, a cart, authentication, real-time reservations, and administrative workflows. MongoDB schemas model users, orders, and reservations.</p><sub>MongoDB · Express.js · React.js · Node.js</sub></td>
-    </tr>
-  </table>
+  <details>
+    <summary>Project descriptions and technologies</summary>
 
-  <table>
-    <tr>
-      <td width="36%" valign="middle"><img src="./assets/career.svg" width="100%" alt="Purple branching path illustration for the career path recommendation system"></td>
-      <td valign="top"><h3>Career path recommendation</h3><p>An interactive counselling platform that organises structured career data and user preferences to support personalised career exploration through a web interface.</p><sub>Structured data · Web development · Recommendations</sub></td>
-    </tr>
-  </table>
+    **Explainable oral cancer detection** · A hybrid deep learning approach combining convolutional and quantum neural networks to analyse histopathological images, with a focus on prediction and interpretability.
+    *CNN · Quantum neural networks · Explainable AI*
 
-  <table>
-    <tr>
-      <td width="36%" valign="middle"><img src="./assets/summary.svg" width="100%" alt="Purple document and summary illustration for the AI document summarization system"></td>
-      <td valign="top"><h3>AI document summarization</h3><p>A Python and NLP application that extracts important information from lengthy text and produces concise summaries.</p><sub>Python · NLP · Text processing</sub></td>
-    </tr>
-  </table>
+    **GUSTOSO** · A restaurant platform with dynamic menus, a cart, authentication, real-time reservations, and administrative workflows. MongoDB schemas model users, orders, and reservations.
+    *MongoDB · Express.js · React.js · Node.js*
+
+    **Career path recommendation** · An interactive counselling platform that organises structured career data and user preferences to support personalised career exploration through a web interface.
+    *Structured data · Web development · Recommendations*
+
+    **AI document summarization** · A Python and NLP application that extracts important information from lengthy text and produces concise summaries.
+    *Python · NLP · Text processing*
+  </details>
 
   <h3>Public code sample</h3>
 
@@ -94,20 +83,20 @@ My internship experience spans full-stack HRMS development, Java web application
 <details open>
   <summary><h2>Experience · work in practice</h2></summary>
 
-  <table>
-    <tr>
-      <td width="34%" valign="middle"><strong>AI Business Analyst Intern</strong><br><sub>Aimtech Business Solutions Pvt. Ltd.</sub></td>
-      <td valign="top">Designed AI-assisted business workflows and researched Tally and accounting solutions to support website strategy. Developed an accountant-focused website and created AI-assisted marketing content and videos.</td>
-    </tr>
-    <tr>
-      <td width="34%" valign="middle"><strong>Full Stack Developer Intern</strong><br><sub>DEVLOOOPERS</sub></td>
-      <td valign="top">Developed HRMS features for employee, attendance, leave, and payroll workflows using React, Node.js, REST APIs, and databases. Contributed to responsive implementation, testing, issue resolution, and deployment support.</td>
-    </tr>
-    <tr>
-      <td width="34%" valign="middle"><strong>Java &amp; Web Development Intern</strong><br><sub>Squad Infotech Pvt. Ltd.</sub></td>
-      <td valign="top">Built a Library Management System using Java Servlets, JDBC, HTML, CSS, and MySQL. Worked on book cataloguing, user transactions, CRUD operations, testing, debugging, and technical documentation.</td>
-    </tr>
-  </table>
+  ### AI Business Analyst Intern
+  **Aimtech Business Solutions Pvt. Ltd.**
+
+  Designed AI-assisted business workflows and researched Tally and accounting solutions to support website strategy. Developed an accountant-focused website and created AI-assisted marketing content and videos.
+
+  ### Full Stack Developer Intern
+  **DEVLOOOPERS**
+
+  Developed HRMS features for employee, attendance, leave, and payroll workflows using React, Node.js, REST APIs, and databases. Contributed to responsive implementation, testing, issue resolution, and deployment support.
+
+  ### Java &amp; Web Development Intern
+  **Squad Infotech Pvt. Ltd.**
+
+  Built a Library Management System using Java Servlets, JDBC, HTML, CSS, and MySQL. Worked on book cataloguing, user transactions, CRUD operations, testing, debugging, and technical documentation.
 </details>
 
 ---
@@ -115,21 +104,17 @@ My internship experience spans full-stack HRMS development, Java web application
 <details open>
   <summary><h2>Education · the foundations</h2></summary>
 
-  <table>
-    <tr>
-      <td width="25%" valign="middle"><strong>2024–2027</strong></td>
-      <td><strong>B.Tech, Computer Engineering</strong><br>K.J. Somaiya College of Engineering, Mumbai</td>
-    </tr>
-    <tr>
-      <td width="25%" valign="middle"><strong>2021–2024</strong></td>
-      <td><strong>Diploma, Computer Engineering</strong><br>K.J. Somaiya Polytechnic, Mumbai</td>
-    </tr>
-  </table>
+  **2024–2027 · B.Tech, Computer Engineering**<br>
+  K.J. Somaiya College of Engineering, Mumbai
 
-  <p><strong>Certifications</strong><br>
-  Artificial Intelligence Essentials V2 · Coursera<br>
-  Full Stack Developer · OneRoadMap<br>
-  Introduction to Accounting Data Analytics and Visualization · Coursera</p>
+  **2021–2024 · Diploma, Computer Engineering**<br>
+  K.J. Somaiya Polytechnic, Mumbai
+
+  **Certifications**
+
+  - Artificial Intelligence Essentials V2 · Coursera
+  - Full Stack Developer · OneRoadMap
+  - Introduction to Accounting Data Analytics and Visualization · Coursera
 </details>
 
 ---
@@ -137,17 +122,13 @@ My internship experience spans full-stack HRMS development, Java web application
 <details open>
   <summary><h2>◌ GitHub activity</h2></summary>
 
-  <p align="center">
+  <p><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdevworks&theme=github_dark" width="100%" alt="GitHub statistics generated from public profile activity"></p>
+  <p><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdevworks&theme=github_dark" width="100%" alt="Languages detected in public repositories"></p>
+
+  <p>
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdevworks&theme=github_light">
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdevworks&theme=github_dark">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdevworks&theme=github_dark" alt="GitHub statistics generated from public profile activity">
-    </picture>
-    &nbsp;
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdevworks&theme=github_light">
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdevworks&theme=github_dark">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdevworks&theme=github_dark" alt="Languages detected in public repositories">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdevworks/mdevworks/output/github-snake-dark.svg">
+      <img src="https://raw.githubusercontent.com/mdevworks/mdevworks/output/github-snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph">
     </picture>
   </p>
 </details>
